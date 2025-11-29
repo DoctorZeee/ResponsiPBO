@@ -1,0 +1,900 @@
+/* ========== RESET & BASE STYLES ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(160deg, #1E1E1E, #2A2A2A);
+    margin: 0;
+    padding: 0;
+    color: white;
+    min-height: 100vh;
+}
+
+/* ========== CONTAINER UTAMA ========== */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* ========== HEADER ========== */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    background: #292929;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #FF6B36;
+    box-shadow: 0 0 15px rgba(255, 100, 50, 0.4);
+}
+
+.header h1 {
+    font-size: 32px;
+    color: #FF6B36;
+    text-shadow: 0 0 10px rgba(255, 100, 50, 0.7);
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #CCC;
+    font-size: 16px;
+}
+
+/* ========== POKEMON CARD (Beranda) ========== */
+.pokemon-card {
+    background: #292929;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #FF6B36;
+    box-shadow: 0 0 15px rgba(255, 100, 50, 0.4);
+    margin-bottom: 20px;
+}
+
+.pokemon-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.pokemon-header h2 {
+    font-size: 28px;
+    color: #FF6B36;
+}
+
+.type-badge {
+    background: #D93A1A;
+    padding: 8px 16px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.fire-type {
+    background: linear-gradient(135deg, #FF6B36, #D93A1A);
+}
+
+.pokemon-image {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.charizard-sprite {
+    font-size: 80px;
+    animation: flameFloat 3s infinite ease-in-out;
+}
+
+@keyframes flameFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+}
+
+/* ========== POKEMON STATS ========== */
+.pokemon-stats {
+    margin-top: 15px;
+}
+
+.stat-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+    padding: 12px;
+    background: #1E1E1E;
+    border-radius: 10px;
+}
+
+.stat-label {
+    font-weight: bold;
+    color: #AAA;
+}
+
+.stat-value {
+    font-size: 18px;
+    font-weight: bold;
+    color: #FF6B36;
+}
+
+.hp-bar {
+    width: 100%;
+    height: 10px;
+    background: #555;
+    border-radius: 10px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.hp-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #FF6B36, #FF8757);
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+/* ========== SPECIAL MOVE SECTION ========== */
+.special-move {
+    margin-top: 20px;
+    padding: 20px;
+    background: #1E1E1E;
+    border-left: 5px solid #FF6B36;
+    border-radius: 10px;
+}
+
+.special-move h3 {
+    color: #FF6B36;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.move-info strong {
+    display: block;
+    font-size: 18px;
+    color: #FFD27F;
+    margin-bottom: 8px;
+}
+
+.move-info p {
+    color: #CCC;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.element-badge {
+    display: inline-block;
+    background: #FF6B36;
+    padding: 6px 12px;
+    border-radius: 12px;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.boost-info {
+    display: inline-block;
+    color: #FFD27F;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.mega-evolve-ready {
+    background: linear-gradient(135deg, #FFD27F, #FF6B36);
+    color: #1E1E1E;
+    padding: 15px;
+    margin-top: 20px;
+    text-align: center;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 18px;
+    animation: glowPulse 2s infinite;
+}
+
+@keyframes glowPulse {
+    0%, 100% { box-shadow: 0 0 10px #FFD27F; }
+    50% { box-shadow: 0 0 25px #FF6B36; }
+}
+
+/* ========== STATISTICS PANEL ========== */
+.stats-panel {
+    background: #292929;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #FF6B36;
+    box-shadow: 0 0 15px rgba(255, 100, 50, 0.4);
+    margin-bottom: 20px;
+}
+
+.stats-panel h3 {
+    color: #FF6B36;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.stat-grid {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    gap: 15px;
+}
+
+.stat-item {
+    flex: 1;
+    background: #1E1E1E;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.stat-number {
+    display: block;
+    font-size: 28px;
+    color: #FF6B36;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.stat-text {
+    display: block;
+    color: #AAA;
+    font-size: 14px;
+}
+
+/* ========== BUTTONS ========== */
+.button-group {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px 25px;
+    text-decoration: none;
+    color: white;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    min-width: 150px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #FF6B36, #FF8757);
+    box-shadow: 0 4px 15px rgba(255, 107, 54, 0.4);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #FF8757, #FFA07A);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 54, 0.6);
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, #D93A1A, #FF6B36);
+    box-shadow: 0 4px 15px rgba(217, 58, 26, 0.4);
+}
+
+.btn-secondary:hover {
+    background: linear-gradient(135deg, #FF6B36, #FF8757);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(217, 58, 26, 0.6);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #FF6B36;
+    color: #FF6B36;
+}
+
+.btn-outline:hover {
+    background: #FF6B36;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-danger {
+    background: #ff4747;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 71, 71, 0.4);
+}
+
+.btn-danger:hover {
+    background: #ff3333;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 51, 51, 0.6);
+}
+
+.btn-large {
+    width: 100%;
+    padding: 18px;
+    font-size: 18px;
+}
+
+/* ========== CURRENT STATUS (Training Page) ========== */
+.current-status {
+    background: #292929;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid #FF6B36;
+    box-shadow: 0 0 15px rgba(255, 100, 50, 0.4);
+    margin-bottom: 25px;
+}
+
+.current-status h3 {
+    color: #FF6B36;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.status-row {
+    display: flex;
+    justify-content: space-around;
+    font-size: 16px;
+    gap: 20px;
+}
+
+.status-row span {
+    flex: 1;
+    text-align: center;
+    padding: 12px;
+    background: #1E1E1E;
+    border-radius: 10px;
+}
+
+.status-row strong {
+    color: #FF6B36;
+    font-size: 18px;
+}
+
+/* ========== TRAINING FORM ========== */
+.training-form {
+    background: #292929;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #FF6B36;
+    box-shadow: 0 0 15px rgba(255, 100, 50, 0.4);
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: #FF6B36;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.form-group select {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #555;
+    border-radius: 10px;
+    background: #1E1E1E;
+    color: white;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.form-group select:focus {
+    outline: none;
+    border-color: #FF6B36;
+    box-shadow: 0 0 10px rgba(255, 107, 54, 0.3);
+}
+
+.form-group select option {
+    background: #1E1E1E;
+    padding: 10px;
+}
+
+.form-group input[type="range"] {
+    width: 100%;
+    height: 8px;
+    border-radius: 5px;
+    background: #555;
+    outline: none;
+    appearance: none;             
+    -webkit-appearance: none;     
+}
+
+.form-group input[type="range"]::-webkit-slider-thumb {
+    appearance: none;             
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #FF6B36;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(255, 107, 54, 0.5);
+}
+
+.form-group input[type="range"]::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #FF6B36;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(255, 107, 54, 0.5);
+    border: none;
+}
+
+.intensity-display {
+    text-align: center;
+    margin: 15px 0;
+    font-size: 20px;
+}
+
+.intensity-display strong {
+    color: #FF6B36;
+    font-size: 28px;
+}
+
+.intensity-guide {
+    text-align: center;
+    color: #AAA;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* ========== TRAINING TIPS ========== */
+.training-tips {
+    background: #1E1E1E;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #FFD27F;
+    margin-bottom: 25px;
+}
+
+.training-tips h4 {
+    color: #FFD27F;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.training-tips ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.training-tips li {
+    padding: 8px 0;
+    color: #CCC;
+    line-height: 1.6;
+    border-bottom: 1px solid #333;
+}
+
+.training-tips li:last-child {
+    border-bottom: none;
+}
+
+.training-tips strong {
+    color: #FF6B36;
+}
+
+/* ========== TRAINING RESULT ========== */
+.training-result {
+    background: #292929;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #27ae60;
+    box-shadow: 0 0 20px rgba(39, 174, 96, 0.4);
+    margin-bottom: 25px;
+    animation: slideIn 0.5s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.training-result.critical {
+    border-color: #FFD700;
+    background: linear-gradient(135deg, #292929, #3A3A1A);
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.5);
+}
+
+.training-result h2 {
+    color: #27ae60;
+    margin-bottom: 20px;
+    font-size: 26px;
+    text-align: center;
+}
+
+.critical-badge {
+    background: linear-gradient(135deg, #FFD700, #FF6B36);
+    color: #1E1E1E;
+    padding: 12px 20px;
+    border-radius: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 20px;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+.result-description {
+    background: #1E1E1E;
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    font-size: 16px;
+    color: #CCC;
+    text-align: center;
+    border-left: 5px solid #FF6B36;
+}
+
+/* ========== CHANGES GRID ========== */
+.changes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.change-item {
+    background: #1E1E1E;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid #555;
+}
+
+.change-label {
+    display: block;
+    color: #AAA;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.change-value {
+    display: block;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.change-value.positive {
+    color: #27ae60;
+}
+
+.change-value.negative {
+    color: #e74c3c;
+}
+
+/* ========== SPECIAL MOVE RESULT ========== */
+.special-move-result {
+    background: linear-gradient(135deg, #1E1E1E, #2A2A1A);
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid #FFD27F;
+    margin-bottom: 25px;
+}
+
+.special-move-result h3 {
+    color: #FFD27F;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.special-move-result p {
+    color: #CCC;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.move-stats {
+    margin-top: 15px;
+}
+
+/* ========== HISTORY PAGE ========== */
+.stats-summary {
+    background: #292929;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #FF6B36;
+    box-shadow: 0 0 15px rgba(255, 100, 50, 0.4);
+    margin-bottom: 25px;
+}
+
+.stats-summary h2 {
+    color: #FF6B36;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.stat-grid-large {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    background: #1E1E1E;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.stat-icon {
+    font-size: 40px;
+}
+
+.stat-info {
+    flex: 1;
+}
+
+.stat-info .stat-number {
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+    color: #FF6B36;
+}
+
+.stat-info .stat-label {
+    display: block;
+    color: #AAA;
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+/* ========== EMPTY STATE ========== */
+.empty-state {
+    background: #292929;
+    padding: 60px 30px;
+    border-radius: 15px;
+    border: 2px solid #FF6B36;
+    box-shadow: 0 0 15px rgba(255, 100, 50, 0.4);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.empty-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.empty-state h3 {
+    color: #FF6B36;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.empty-state p {
+    color: #AAA;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+/* ========== HISTORY TABLE ========== */
+.history-section {
+    background: #292929;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #FF6B36;
+    box-shadow: 0 0 15px rgba(255, 100, 50, 0.4);
+    margin-bottom: 25px;
+}
+
+.history-section h2 {
+    color: #FF6B36;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.history-table thead {
+    background: #FF6B36;
+    color: white;
+}
+
+.history-table th {
+    padding: 15px;
+    text-align: left;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.history-table td {
+    padding: 15px;
+    border-bottom: 1px solid #555;
+    color: #CCC;
+}
+
+.history-table tr:hover {
+    background: #1E1E1E;
+}
+
+.critical-row {
+    background: #3A3A1A !important;
+}
+
+.training-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 15px;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.training-badge.attack {
+    background: #e74c3c;
+}
+
+.training-badge.defense {
+    background: #3498db;
+}
+
+.training-badge.speed {
+    background: #f39c12;
+}
+
+.intensity-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 10px;
+    background: #555;
+    color: white;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.before-after {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.before {
+    color: #AAA;
+}
+
+.arrow {
+    color: #FF6B36;
+    font-weight: bold;
+}
+
+.after {
+    font-weight: bold;
+    color: white;
+}
+
+.change {
+    font-size: 12px;
+}
+
+.change.positive {
+    color: #27ae60;
+}
+
+.change.negative {
+    color: #e74c3c;
+}
+
+.special-move-badge {
+    display: inline-block;
+    padding: 6px 10px;
+    background: #FFD27F;
+    color: #1E1E1E;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.critical-label {
+    display: block;
+    margin-top: 5px;
+    color: #FFD700;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #AAA;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .pokemon-header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .charizard-sprite {
+        font-size: 60px;
+    }
+
+    .stat-grid {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .stat-item {
+        width: 100%;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+        min-width: auto;
+    }
+
+    .status-row {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .changes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-grid-large {
+        grid-template-columns: 1fr;
+    }
+
+    .history-table {
+        font-size: 12px;
+    }
+
+    .history-table th,
+    .history-table td {
+        padding: 10px 8px;
+    }
+}

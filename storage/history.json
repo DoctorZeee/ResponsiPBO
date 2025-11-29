@@ -1,0 +1,80 @@
+[
+    {
+        "trainingType": "Attack",
+        "intensity": 3,
+        "levelBefore": 5,
+        "levelAfter": 5,
+        "hpBefore": 120,
+        "hpAfter": 120,
+        "description": "Latihan menyerang standar.",
+        "isCritical": false,
+        "specialMove": "Flamethrower",
+        "id": 1,
+        "timestamp": "2025-11-29 23:21:48"
+    },
+    {
+        "trainingType": "Defense",
+        "intensity": 10,
+        "levelBefore": 5,
+        "levelAfter": 4.8,
+        "hpBefore": 120,
+        "hpAfter": 120,
+        "description": "Latihan pertahanan meningkatkan ketahanan! \u26a0\ufe0f Fire type kurang efektif di defensive training.",
+        "isCritical": false,
+        "specialMove": "Flamethrower",
+        "id": 2,
+        "timestamp": "2025-11-29 23:21:56"
+    },
+    {
+        "trainingType": "Speed",
+        "intensity": 10,
+        "levelBefore": 4.8,
+        "levelAfter": 4.8,
+        "hpBefore": 120,
+        "hpAfter": 120,
+        "description": "CRITICAL TRAINING! Kecepatan meningkat drastis!",
+        "isCritical": true,
+        "specialMove": "Flamethrower",
+        "id": 3,
+        "timestamp": "2025-11-29 23:22:02"
+    },
+    {
+        "trainingType": "Attack",
+        "intensity": 10,
+        "levelBefore": 4.8,
+        "levelAfter": 6,
+        "hpBefore": 120,
+        "hpAfter": 120,
+        "description": "Latihan menyerang intensif! Menguras stamina. \ud83d\udd25 FIRE TYPE BONUS: +1.2 extra XP!",
+        "isCritical": false,
+        "specialMove": "Flamethrower",
+        "id": 4,
+        "timestamp": "2025-11-29 23:22:11"
+    },
+    {
+        "trainingType": "Defense",
+        "intensity": 7,
+        "levelBefore": 6,
+        "levelAfter": 6,
+        "hpBefore": 120,
+        "hpAfter": 120,
+        "description": "Latihan pertahanan meningkatkan ketahanan!",
+        "isCritical": false,
+        "specialMove": "Flamethrower",
+        "id": 5,
+        "timestamp": "2025-11-29 23:25:33"
+    },
+    {
+        "trainingType": "Attack",
+        "intensity": 7,
+        "levelBefore": 6,
+        "levelAfter": 6.3,
+        "hpBefore": 120,
+        "hpAfter": 120,
+        "description": "Latihan menyerang standar. \ud83d\udd25 FIRE TYPE BONUS: +0.3 extra XP!",
+        "isCritical": false,
+        "specialMove": "Flamethrower",
+        "id": 6,
+        "timestamp": "2025-11-29 23:31:36"
+    }
+]
